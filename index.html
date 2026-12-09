@@ -150,8 +150,8 @@ const SHEET_URL = "https://script.google.com/macros/s/AKfycbzGRAhjdY7ba3iYykERsJ
 // 마이너스 재고 (스냅샷)
 const NEG = [
  {style:"GF8LCT522", name:"리버시블 무스탕 더플 코트", season:"26FW", colors:[
-   {code:"CR", cname:"CREAM", short:-111, sizes:"S -77 · M -34"},
-   {code:"DR", cname:"DARK BROWN", short:-18, sizes:"S -18"}
+   {code:"CR", cname:"CREAM", short:-90, sizes:"S -57 · M -33"},
+   {code:"DR", cname:"DARK BROWN", short:-16, sizes:"S -16"}
  ]},
  {style:"WBD1L04507", name:"GNRL 에센셜 후드 집업", season:"24SS", colors:[
    {code:"BK", cname:"BLACK", short:-12, sizes:"L -12"}
@@ -165,14 +165,8 @@ const NEG = [
  {style:"GF7LKC501", name:"에센셜 크루넥 가디건", season:"26FW", colors:[
    {code:"PL", cname:"PLUM", short:-3, sizes:"S -2 · M -1"}
  ]},
- {style:"GF1LPT501", name:"부츠컷 워싱 데님 팬츠", season:"26SS", colors:[
-   {code:"DN", cname:"DARK(DEEP) NAVY", short:-2, sizes:"M -2"}
- ]},
  {style:"GF7LKC509", name:"더블 레이어드 릴렉스 크루넥 가디건", season:"26FW", colors:[
    {code:"GR", cname:"GREY", short:-2, sizes:"S -2"}
- ]},
- {style:"GF7LKP527", name:"뉴클래식 울 케이블 크루넥 풀오버", season:"26FW", colors:[
-   {code:"CR", cname:"CREAM", short:-2, sizes:"M -2"}
  ]},
  {style:"QBD1L95503", name:"에센셜 데일리 하이 삭스", season:"24SS", colors:[
    {code:"MT", cname:"multi", short:-2, sizes:"F -2"}
@@ -198,12 +192,12 @@ const NEG = [
  {style:"GF7LSH507", name:"링클프리 뉴클래식 리벳 셔츠", season:"26FW", colors:[
    {code:"BK", cname:"BLACK", short:-1, sizes:"L -1"}
  ]},
- {style:"WBE4L05525", name:"데일리 리브드 터틀넥 풀오버", season:"25FW", colors:[
-   {code:"BL", cname:"BLUE", short:-1, sizes:"L -1"}
+ {style:"WBD4L05547", name:"리브드 터틀넥 풀오버", season:"24FW", colors:[
+   {code:"BU", cname:"BURGUNDY", short:-1, sizes:"S -1"}
  ]}
 ];
 
-const FWREORDER = [{"style": "GF3LKP506", "color": "MG", "am": "추가 파샬 입고 3장 (10/8 예정)"}, {"style": "GF3LKP506", "color": "BK", "am": "추가 파샬 입고 4장 (10/8 예정)"}, {"style": "GF3LKP506", "color": "BU", "am": "추가 파샬 입고 15장 (10/8 예정)"}, {"style": "GF7LKV519", "color": "GR", "am": "추가 파샬 입고 91장 (10/30 예정)"}, {"style": "GF7LKV519", "color": "BK", "am": "추가 파샬 입고 9장 (10/30 예정)"}, {"style": "GF7LKV519", "color": "BU", "am": "추가 파샬 입고 30장 (10/30 예정)"}, {"style": "GF7LKC503", "color": "BK", "am": "추가 파샬 입고 500장 (12/22 예정)"}, {"style": "GF7LKC503", "color": "CH", "am": "추가 파샬 입고 500장 (12/22 예정)"}, {"style": "GF7LKC503", "color": "GR", "am": "추가 파샬 입고 49장 (11/11 예정)"}, {"style": "GF7LKC503", "color": "NA", "am": "추가 파샬 입고 500장 (12/22 예정)"}, {"style": "GF7LKC503", "color": "WH", "am": "추가 파샬 입고 3장 (11/11 예정)"}, {"style": "GF7LKC503", "color": "DN", "am": "추가 파샬 입고 340장 (12/22 예정)"}, {"style": "GF7LKC511", "color": "BR", "am": "추가 파샬 입고 2장 (11/6 예정)"}, {"style": "GF7LPT501", "color": "BK", "am": "추가 파샬 입고 5장 (11/10 예정)"}, {"style": "GF7LPT501", "color": "LB", "am": "추가 파샬 입고 3장 (11/10 예정)"}, {"style": "GF7LKC501", "color": "WH", "am": "추가 파샬 입고 3장 (11/26 예정)"}, {"style": "GF7LKC501", "color": "OA", "am": "추가 파샬 입고 1,202장 (12/22 예정)"}, {"style": "GF7LKC501", "color": "PL", "am": "추가 파샬 입고 1장 (11/26 예정)"}, {"style": "GF3LPT501", "color": "BK", "am": "추가 파샬 입고 6장 (11/10 예정)"}, {"style": "GF3LPT501", "color": "DN", "am": "추가 파샬 입고 12장 (11/10 예정)"}, {"style": "GF3LKP513", "color": "PL", "am": "추가 파샬 입고 1장 (11/24 예정)"}, {"style": "GF3LKP513", "color": "OA", "am": "추가 파샬 입고 1장 (11/24 예정)"}, {"style": "GF3LOP515", "color": "BK", "am": "추가 파샬 입고 1장 (11/17 예정)"}, {"style": "GF7LKC503", "color": "DR", "am": "추가 파샬 입고 650장 (12/22 예정)"}, {"style": "GF7LKC501", "color": "CH", "am": "추가 파샬 입고 1,500장 (12/22 예정)"}, {"style": "GF8LCT522", "color": "DR", "am": "12/30 입고예정 2,500장"}, {"style": "GF8LCT522", "color": "BK", "am": "12/30 입고예정 800장"}, {"style": "GF8LCT522", "color": "CR", "am": "12/23 입고예정 700장"}, {"style": "GF4LKC534", "color": "BK", "am": "추가 파샬 입고 150장 (12/22 예정)"}, {"style": "GF4LKC534", "color": "MI", "am": "추가 파샬 입고 220장 (12/22 예정)"}, {"style": "GF8LPT502", "color": "BK", "am": "1/5 입고예정 250장"}, {"style": "GF8LPT502", "color": "DB", "am": "1/5 입고예정 250장"}, {"style": "GF4LKC534", "color": "MG", "am": "12/22 입고예정 150장"}];  /* 26FW 생산스케줄 리오더(ㄱㄱ 시 주입, Apps Script 피드 미포함분) */
+const FWREORDER = [{"style": "GF3LKP506", "color": "MG", "am": "추가 파샬 입고 3장 (10/8 예정)"}, {"style": "GF3LKP506", "color": "BK", "am": "추가 파샬 입고 4장 (10/8 예정)"}, {"style": "GF3LKP506", "color": "BU", "am": "추가 파샬 입고 15장 (10/8 예정)"}, {"style": "GF7LKV519", "color": "GR", "am": "추가 파샬 입고 91장 (10/30 예정)"}, {"style": "GF7LKV519", "color": "BK", "am": "추가 파샬 입고 9장 (10/30 예정)"}, {"style": "GF7LKV519", "color": "BU", "am": "추가 파샬 입고 30장 (10/30 예정)"}, {"style": "GF7LKC503", "color": "BK", "am": "추가 파샬 입고 500장 (12/22 예정)"}, {"style": "GF7LKC503", "color": "CH", "am": "추가 파샬 입고 500장 (12/22 예정)"}, {"style": "GF7LKC503", "color": "GR", "am": "추가 파샬 입고 49장 (11/11 예정)"}, {"style": "GF7LKC503", "color": "NA", "am": "추가 파샬 입고 500장 (12/22 예정)"}, {"style": "GF7LKC503", "color": "WH", "am": "추가 파샬 입고 3장 (11/11 예정)"}, {"style": "GF7LKC503", "color": "DN", "am": "추가 파샬 입고 340장 (12/22 예정)"}, {"style": "GF7LKC511", "color": "BR", "am": "추가 파샬 입고 2장 (11/6 예정)"}, {"style": "GF7LPT501", "color": "BK", "am": "추가 파샬 입고 5장 (11/10 예정)"}, {"style": "GF7LPT501", "color": "LB", "am": "추가 파샬 입고 3장 (11/10 예정)"}, {"style": "GF7LKC501", "color": "WH", "am": "추가 파샬 입고 3장 (11/26 예정)"}, {"style": "GF7LKC501", "color": "OA", "am": "추가 파샬 입고 1,202장 (12/22 예정)"}, {"style": "GF7LKC501", "color": "PL", "am": "추가 파샬 입고 1장 (11/26 예정)"}, {"style": "GF3LPT501", "color": "BK", "am": "추가 파샬 입고 6장 (11/10 예정)"}, {"style": "GF3LPT501", "color": "DN", "am": "추가 파샬 입고 12장 (11/10 예정)"}, {"style": "GF3LKP513", "color": "PL", "am": "추가 파샬 입고 1장 (11/24 예정)"}, {"style": "GF3LKP513", "color": "OA", "am": "추가 파샬 입고 1장 (11/24 예정)"}, {"style": "GF3LOP515", "color": "BK", "am": "추가 파샬 입고 1장 (11/17 예정)"}, {"style": "GF7LKC503", "color": "DR", "am": "추가 파샬 입고 650장 (12/22 예정)"}, {"style": "GF7LKC501", "color": "CH", "am": "추가 파샬 입고 1,500장 (12/22 예정)"}, {"style": "GF8LCT522", "color": "DR", "am": "12/30 입고예정 2,500장"}, {"style": "GF8LCT522", "color": "BK", "am": "12/30 입고예정 800장"}, {"style": "GF8LCT522", "color": "CR", "am": "12/21 입고예정 700장"}, {"style": "GF4LKC534", "color": "BK", "am": "추가 파샬 입고 150장 (12/22 예정)"}, {"style": "GF4LKC534", "color": "MI", "am": "추가 파샬 입고 220장 (12/22 예정)"}, {"style": "GF8LPT502", "color": "BK", "am": "1/5 입고예정 250장"}, {"style": "GF8LPT502", "color": "DB", "am": "1/5 입고예정 250장"}, {"style": "GF4LKC534", "color": "MG", "am": "12/22 입고예정 150장"}];  /* 26FW 생산스케줄 리오더(ㄱㄱ 시 주입, Apps Script 피드 미포함분) */
 
 let PROD={}, INC={}, INCSIZE={}, INCSIZED={}, meta={state:"loading"}, curFilter="pending", curSeason="all";
 function seasonGroup(s){ const v=s.season||""; return v==="26SS"?"26SS":v==="26FW"?"26FW":"이월"; }
