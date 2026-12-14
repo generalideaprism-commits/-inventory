@@ -150,38 +150,44 @@ const SHEET_URL = "https://script.google.com/macros/s/AKfycbzGRAhjdY7ba3iYykERsJ
 // 마이너스 재고 (스냅샷)
 const NEG = [
  {style:"GF8LCT522", name:"리버시블 무스탕 더플 코트", season:"26FW", colors:[
-   {code:"BK", cname:"BLACK", short:-112, sizes:"S -104 · M -8"},
+   {code:"BK", cname:"BLACK", short:-113, sizes:"S -104 · M -9"},
    {code:"CR", cname:"CREAM", short:-120, sizes:"S -77 · M -43"},
-   {code:"DR", cname:"DARK BROWN", short:-402, sizes:"S -312 · M -90"},
+   {code:"DR", cname:"DARK BROWN", short:-404, sizes:"S -314 · M -90"},
    {code:"IV", cname:"IVORY", short:-12, sizes:"S -10 · M -2"}
  ]},
  {style:"GF7LKC509", name:"더블 레이어드 릴렉스 크루넥 가디건", season:"26FW", colors:[
-   {code:"GR", cname:"GREY", short:-89, sizes:"S -48 · M -26 · L -15"}
+   {code:"GR", cname:"GREY", short:-93, sizes:"S -52 · M -26 · L -15"}
  ]},
  {style:"GF7LKC501", name:"에센셜 크루넥 가디건", season:"26FW", colors:[
    {code:"BK", cname:"BLACK", short:-8, sizes:"XL -8"},
    {code:"CH", cname:"CHARCOAL", short:-14, sizes:"S -12 · XL -2"},
    {code:"GR", cname:"GREY", short:-2, sizes:"L -1 · XL -1"},
    {code:"OA", cname:"OATMEAL", short:-19, sizes:"S -2 · M -6 · L -8 · XL -3"},
-   {code:"PL", cname:"PLUM", short:-2, sizes:"S -2"}
+   {code:"PL", cname:"PLUM", short:-2, sizes:"S -2"},
+   {code:"TO", cname:"TOMATO", short:-4, sizes:"S -4"}
  ]},
  {style:"GF8LPT502", name:"기모 스트레치 스트레이트 데님 팬츠", season:"26FW", colors:[
-   {code:"BK", cname:"BLACK", short:-16, sizes:"S -3 · M -10 · L -3"},
+   {code:"BK", cname:"BLACK", short:-20, sizes:"S -3 · M -14 · L -3"},
    {code:"DB", cname:"DEEP BLUE", short:-14, sizes:"S -1 · M -7 · L -6"}
+ ]},
+ {style:"GF7LKC505", name:"시그니처 슈퍼파인 울 케이블 가디건", season:"26FW", colors:[
+   {code:"BU", cname:"BURGUNDY", short:-14, sizes:"M -14"},
+   {code:"CH", cname:"CHARCOAL", short:-6, sizes:"S -6"},
+   {code:"NA", cname:"NAVY", short:-5, sizes:"S -2 · L -3"}
  ]},
  {style:"GF7LKC503", name:"GNRL 에센셜 가디건", season:"26FW", colors:[
    {code:"BK", cname:"BLACK", short:-5, sizes:"L -3 · XL -2"},
-   {code:"CH", cname:"CHARCOAL", short:-16, sizes:"S -12 · L -2 · XL -2"}
+   {code:"CH", cname:"CHARCOAL", short:-18, sizes:"S -14 · L -2 · XL -2"}
  ]},
  {style:"GF7LKV519", name:"캡슬리브 하프넥 베스트", season:"26FW", colors:[
    {code:"BK", cname:"BLACK", short:-16, sizes:"S -3 · M -10 · L -3"}
  ]},
- {style:"WBD3L11502", name:"기모 스트레치 스트레이트 데님 팬츠", season:"24FW", colors:[
-   {code:"NA", cname:"NAVY", short:-16, sizes:"M -16"}
- ]},
  {style:"WBD3L05515", name:"울 케이블 터틀넥 풀오버", season:"24FW", colors:[
    {code:"BK", cname:"BLACK", short:-5, sizes:"S -1 · M -4"},
    {code:"CH", cname:"CHARCOAL", short:-10, sizes:"S -4 · M -4 · L -2"}
+ ]},
+ {style:"WBD3L11502", name:"기모 스트레치 스트레이트 데님 팬츠", season:"24FW", colors:[
+   {code:"NA", cname:"NAVY", short:-15, sizes:"M -15"}
  ]},
  {style:"GF4LKC534", name:"하이넥 레글런 하찌 가디건", season:"26FW", colors:[
    {code:"BK", cname:"BLACK", short:-2, sizes:"M -2"},
@@ -192,9 +198,24 @@ const NEG = [
    {code:"BK", cname:"BLACK", short:-6, sizes:"S -2 · L -4"},
    {code:"CH", cname:"CHARCOAL", short:-2, sizes:"L -2"}
  ]},
+ {style:"WBD3L04503", name:"GNRL 에센셜 가디건", season:"24FW", colors:[
+   {code:"DR", cname:"DARK BROWN", short:-8, sizes:"L -8"}
+ ]},
  {style:"WBD4L05559", name:"하트 케이블 풀오버", season:"24FW", colors:[
    {code:"IV", cname:"IVORY", short:-4, sizes:"M -4"},
    {code:"RE", cname:"RED", short:-4, sizes:"L -4"}
+ ]},
+ {style:"GF3LTS511", name:"골지 소프트 터틀넥 티셔츠", season:"26FW", colors:[
+   {code:"BK", cname:"BLACK", short:-6, sizes:"S -4 · M -2"},
+   {code:"IV", cname:"IVORY", short:-1, sizes:"M -1"}
+ ]},
+ {style:"GF8LKC550", name:"울 노르딕 더플 가디건", season:"26FW", colors:[
+   {code:"NA", cname:"NAVY", short:-6, sizes:"S -6"},
+   {code:"PC", cname:"PISTACHIO", short:-1, sizes:"S -1"}
+ ]},
+ {style:"WBD3L04501", name:"에센셜 크루넥 가디건", season:"24FW", colors:[
+   {code:"DN", cname:"DARK(DEEP) NAVY", short:-4, sizes:"S -4"},
+   {code:"SM", cname:"SAGE MINT", short:-2, sizes:"M -2"}
  ]},
  {style:"WBD4L01530", name:"히트 올데이 크루넥 티셔츠", season:"24FW", colors:[
    {code:"BK", cname:"BLACK", short:-3, sizes:"M -3"},
@@ -203,6 +224,9 @@ const NEG = [
  {style:"WBD4L05546", name:"슈퍼파인 울 스퀘어넥 풀오버", season:"24FW", colors:[
    {code:"BK", cname:"BLACK", short:-4, sizes:"S -4"},
    {code:"BU", cname:"BURGUNDY", short:-2, sizes:"M -2"}
+ ]},
+ {style:"GF3USS006", name:"빈티지 플리스 풀오버", season:"26FW", colors:[
+   {code:"NA", cname:"NAVY", short:-5, sizes:"M -2 · XL -3"}
  ]},
  {style:"SBD4U05022", name:"울 스노우 노르딕 풀오버", season:"24FW", colors:[
    {code:"CH", cname:"CHARCOAL", short:-3, sizes:"L -3"},
@@ -222,9 +246,8 @@ const NEG = [
    {code:"GR", cname:"GREY", short:-1, sizes:"L -1"},
    {code:"IV", cname:"IVORY", short:-2, sizes:"M -2"}
  ]},
- {style:"WBD3L04501", name:"에센셜 크루넥 가디건", season:"24FW", colors:[
-   {code:"DN", cname:"DARK(DEEP) NAVY", short:-2, sizes:"S -2"},
-   {code:"SM", cname:"SAGE MINT", short:-2, sizes:"M -2"}
+ {style:"GF1LKP506", name:"코튼 레이어드 브이넥 니트 풀오버", season:"26SS", colors:[
+   {code:"WH", cname:"WHITE", short:-4, sizes:"S -3 · M -1"}
  ]},
  {style:"WBE3L05531", name:"브이넥 슬릿 하찌 니트 풀오버", season:"25FW", colors:[
    {code:"CH", cname:"CHARCOAL", short:-2, sizes:"M -2"},
@@ -232,6 +255,9 @@ const NEG = [
  ]},
  {style:"WBE4L10522", name:"리버시블 무스탕 더플 코트", season:"25FW", colors:[
    {code:"DR", cname:"DARK BROWN", short:-4, sizes:"M -4"}
+ ]},
+ {style:"GF1LSH501", name:"클래식 스트라이프 리벳 셔츠", season:"26SS", colors:[
+   {code:"GR", cname:"GREY", short:-3, sizes:"M -3"}
  ]},
  {style:"SBD3U01005", name:"포스트맨 롱 슬리브 티", season:"24FW", colors:[
    {code:"BK", cname:"BLACK", short:-1, sizes:"S -1"},
@@ -247,6 +273,12 @@ const NEG = [
  ]},
  {style:"GF3LTS503", name:"드레이프 셔링 긴팔 티셔츠", season:"26FW", colors:[
    {code:"CH", cname:"CHARCOAL", short:-2, sizes:"M -2"}
+ ]},
+ {style:"GF3UKP008", name:"하프넥 헤어리 니트 풀오버", season:"26FW", colors:[
+   {code:"CH", cname:"CHARCOAL", short:-2, sizes:"L -2"}
+ ]},
+ {style:"GF7LKP512", name:"레이어드 브이넥 니트 풀오버", season:"26FW", colors:[
+   {code:"BK", cname:"BLACK", short:-2, sizes:"L -2"}
  ]},
  {style:"GF7LPT501", name:"부츠컷 워싱 데님 팬츠", season:"26FW", colors:[
    {code:"BK", cname:"BLACK", short:-2, sizes:"M -1 · L -1"}
@@ -264,8 +296,8 @@ const NEG = [
  {style:"WBD1L51542", name:"라이트 벨로아 집업", season:"24SS", colors:[
    {code:"MG", cname:"MELANGE GREY", short:-2, sizes:"S -1 · L -1"}
  ]},
- {style:"GF1LKP506", name:"코튼 레이어드 브이넥 니트 풀오버", season:"26SS", colors:[
-   {code:"WH", cname:"WHITE", short:-1, sizes:"M -1"}
+ {style:"WBE4L05525", name:"데일리 리브드 터틀넥 풀오버", season:"25FW", colors:[
+   {code:"BK", cname:"BLACK", short:-2, sizes:"S -2"}
  ]},
  {style:"GF1LKP507", name:"헨리넥 레이어드 니트 풀오버", season:"26SS", colors:[
    {code:"BK", cname:"BLACK", short:-1, sizes:"M -1"}
@@ -276,8 +308,8 @@ const NEG = [
  {style:"GF3LSK510", name:"플리스 롱 스커트", season:"26FW", colors:[
    {code:"CR", cname:"CREAM", short:-1, sizes:"XL -1"}
  ]},
- {style:"GF3LTS511", name:"골지 소프트 터틀넥 티셔츠", season:"26FW", colors:[
-   {code:"IV", cname:"IVORY", short:-1, sizes:"M -1"}
+ {style:"GF4LCT519", name:"리버시블 스웨이드 무스탕 코트", season:"26FW", colors:[
+   {code:"BK", cname:"BLACK", short:-1, sizes:"M -1"}
  ]},
  {style:"GF4UKC415", name:"[월레스와 그로밋 콜라보]그래픽 카라 니트 가디건", season:"26FW", colors:[
    {code:"NA", cname:"NAVY", short:-1, sizes:"M -1"}
@@ -287,6 +319,9 @@ const NEG = [
  ]},
  {style:"GF7LSH507", name:"링클프리 뉴클래식 리벳 셔츠", season:"26FW", colors:[
    {code:"BK", cname:"BLACK", short:-1, sizes:"L -1"}
+ ]},
+ {style:"GF7LTS505", name:"NB 에어리 라운드넥 핀턱 티셔츠", season:"26FW", colors:[
+   {code:"BK", cname:"BLACK", short:-1, sizes:"M -1"}
  ]},
  {style:"GF8LKP534", name:"헤어리 스트라이프 루즈핏 풀오버", season:"26FW", colors:[
    {code:"RE", cname:"RED", short:-1, sizes:"L -1"}
@@ -308,6 +343,9 @@ const NEG = [
  ]},
  {style:"WBD4L44542", name:"뉴클래식 울 터틀넥 하프 풀오버", season:"24FW", colors:[
    {code:"BK", cname:"BLACK", short:-1, sizes:"L -1"}
+ ]},
+ {style:"WBE1L13510", name:"NA 파인 플리츠 미디스커트", season:"25SS", colors:[
+   {code:"WH", cname:"WHITE", short:-1, sizes:"S -1"}
  ]},
  {style:"WBE3L10511", name:"울 카라 핸드메이드 숏 코트", season:"25FW", colors:[
    {code:"MG", cname:"MELANGE GREY", short:-1, sizes:"M -1"}
