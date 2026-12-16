@@ -150,31 +150,31 @@ const SHEET_URL = "https://script.google.com/macros/s/AKfycbzGRAhjdY7ba3iYykERsJ
 // 마이너스 재고 (스냅샷)
 const NEG = [
  {style:"GF8LCT522", name:"리버시블 무스탕 더플 코트", season:"26FW", colors:[
-   {code:"BK", cname:"BLACK", short:-141, sizes:"S -130 · M -7 · L -4"},
-   {code:"CR", cname:"CREAM", short:-131, sizes:"S -82 · M -49"},
-   {code:"DR", cname:"DARK BROWN", short:-508, sizes:"S -380 · M -126 · L -2"},
-   {code:"IV", cname:"IVORY", short:-4, sizes:"S -4"}
+   {code:"BK", cname:"BLACK", short:-160, sizes:"S -150 · M -10"},
+   {code:"CR", cname:"CREAM", short:-138, sizes:"S -85 · M -53"},
+   {code:"DR", cname:"DARK BROWN", short:-540, sizes:"S -388 · M -148 · L -4"}
  ]},
  {style:"GF8LPT502", name:"기모 스트레치 스트레이트 데님 팬츠", season:"26FW", colors:[
    {code:"BK", cname:"BLACK", short:-14, sizes:"S -4 · M -10"},
-   {code:"DB", cname:"DEEP BLUE", short:-13, sizes:"M -7 · L -6"}
+   {code:"DB", cname:"DEEP BLUE", short:-14, sizes:"S -1 · M -7 · L -6"}
  ]},
  {style:"WBE2L05512", name:"에어리 에센셜 하프 니트", season:"25SS", colors:[
    {code:"PI", cname:"PINK", short:-27, sizes:"M -27"}
  ]},
  {style:"GF4LKC534", name:"하이넥 레글런 하찌 가디건", season:"26FW", colors:[
-   {code:"BK", cname:"BLACK", short:-3, sizes:"M -2 · L -1"},
-   {code:"MG", cname:"MELANGE GREY", short:-7, sizes:"S -1 · M -4 · L -2"},
+   {code:"BK", cname:"BLACK", short:-4, sizes:"M -3 · L -1"},
+   {code:"MG", cname:"MELANGE GREY", short:-8, sizes:"S -1 · M -5 · L -2"},
    {code:"MI", cname:"MINT", short:-8, sizes:"M -5 · L -3"}
+ ]},
+ {style:"GF7LKC501", name:"에센셜 크루넥 가디건", season:"26FW", colors:[
+   {code:"GR", cname:"GREY", short:-1, sizes:"S -1"},
+   {code:"PL", cname:"PLUM", short:-2, sizes:"S -2"},
+   {code:"TO", cname:"TOMATO", short:-2, sizes:"S -2"},
+   {code:"WH", cname:"WHITE", short:-10, sizes:"M -10"}
  ]},
  {style:"GF7LKC505", name:"시그니처 슈퍼파인 울 케이블 가디건", season:"26FW", colors:[
    {code:"BU", cname:"BURGUNDY", short:-12, sizes:"M -12"},
    {code:"NA", cname:"NAVY", short:-3, sizes:"L -3"}
- ]},
- {style:"GF7LKC501", name:"에센셜 크루넥 가디건", season:"26FW", colors:[
-   {code:"PL", cname:"PLUM", short:-2, sizes:"S -2"},
-   {code:"TO", cname:"TOMATO", short:-2, sizes:"S -2"},
-   {code:"WH", cname:"WHITE", short:-10, sizes:"M -10"}
  ]},
  {style:"GF3LTS511", name:"골지 소프트 터틀넥 티셔츠", season:"26FW", colors:[
    {code:"BK", cname:"BLACK", short:-6, sizes:"S -4 · M -2"}
@@ -191,10 +191,6 @@ const NEG = [
  {style:"GF1LSH501", name:"클래식 스트라이프 리벳 셔츠", season:"26SS", colors:[
    {code:"GR", cname:"GREY", short:-3, sizes:"M -3"}
  ]},
- {style:"WBD3L04501", name:"에센셜 크루넥 가디건", season:"24FW", colors:[
-   {code:"DN", cname:"DARK(DEEP) NAVY", short:-2, sizes:"S -2"},
-   {code:"KH", cname:"KHAKI", short:-1, sizes:"S -1"}
- ]},
  {style:"GF3LJP526", name:"뉴베이직 라운지 후드집업", season:"26FW", colors:[
    {code:"CH", cname:"CHARCOAL", short:-2, sizes:"M -2"}
  ]},
@@ -204,17 +200,18 @@ const NEG = [
  {style:"GF7LKC509", name:"더블 레이어드 릴렉스 크루넥 가디건", season:"26FW", colors:[
    {code:"GR", cname:"GREY", short:-2, sizes:"S -2"}
  ]},
- {style:"GF7LKV519", name:"캡슬리브 하프넥 베스트", season:"26FW", colors:[
-   {code:"BK", cname:"BLACK", short:-2, sizes:"S -2"}
- ]},
  {style:"QBD1L95503", name:"에센셜 데일리 하이 삭스", season:"24SS", colors:[
    {code:"MT", cname:"multi", short:-2, sizes:"F -2"}
  ]},
  {style:"WBD1L04507", name:"GNRL 에센셜 후드 집업", season:"24SS", colors:[
    {code:"IV", cname:"IVORY", short:-2, sizes:"S -2"}
  ]},
- {style:"GF3UKP008", name:"하프넥 헤어리 니트 풀오버", season:"26FW", colors:[
-   {code:"CH", cname:"CHARCOAL", short:-1, sizes:"L -1"}
+ {style:"WBD3L04501", name:"에센셜 크루넥 가디건", season:"24FW", colors:[
+   {code:"DN", cname:"DARK(DEEP) NAVY", short:-2, sizes:"S -2"}
+ ]},
+ {style:"WBE4L05539", name:"더스트 스노우 니트 풀오버", season:"25FW", colors:[
+   {code:"BE", cname:"BEIGE", short:-1, sizes:"S -1"},
+   {code:"BK", cname:"BLACK", short:-1, sizes:"S -1"}
  ]},
  {style:"GF4LCT519", name:"리버시블 스웨이드 무스탕 코트", season:"26FW", colors:[
    {code:"BK", cname:"BLACK", short:-1, sizes:"M -1"}
@@ -222,8 +219,23 @@ const NEG = [
  {style:"GF7LTS505", name:"NB 에어리 라운드넥 핀턱 티셔츠", season:"26FW", colors:[
    {code:"BK", cname:"BLACK", short:-1, sizes:"M -1"}
  ]},
- {style:"GF8LKC550", name:"울 노르딕 더플 가디건", season:"26FW", colors:[
-   {code:"LA", cname:"LAVENDER", short:-1, sizes:"L -1"}
+ {style:"WBD1L02516", name:"2003 뉴욕 크롭 후드티", season:"24SS", colors:[
+   {code:"GN", cname:"GREEN", short:-1, sizes:"M -1"}
+ ]},
+ {style:"WBD3L05515", name:"울 케이블 터틀넥 풀오버", season:"24FW", colors:[
+   {code:"CH", cname:"CHARCOAL", short:-1, sizes:"M -1"}
+ ]},
+ {style:"WBD3L11502", name:"기모 스트레치 스트레이트 데님 팬츠", season:"24FW", colors:[
+   {code:"NA", cname:"NAVY", short:-1, sizes:"M -1"}
+ ]},
+ {style:"WBD4L01530", name:"히트 올데이 크루넥 티셔츠", season:"24FW", colors:[
+   {code:"BR", cname:"BROWN", short:-1, sizes:"S -1"}
+ ]},
+ {style:"WBD4L05547", name:"리브드 터틀넥 풀오버", season:"24FW", colors:[
+   {code:"IV", cname:"IVORY", short:-1, sizes:"M -1"}
+ ]},
+ {style:"WBD4L44542", name:"뉴클래식 울 터틀넥 하프 풀오버", season:"24FW", colors:[
+   {code:"BK", cname:"BLACK", short:-1, sizes:"S -1"}
  ]},
  {style:"WBE4L04551", name:"스완 노르딕 니트 가디건", season:"25FW", colors:[
    {code:"BK", cname:"BLACK", short:-1, sizes:"L -1"}
