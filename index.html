@@ -274,7 +274,7 @@ function statusOf(style){
 
 // ── 입고현황(실물도착, 이번 달·전산 미반영) : style|color -> [{date,vendor,qty,arrived}] ──
 function tabVendor(t){ return String(t||"").replace(/^\s*\d{1,2}월\s*\d{1,2}일?\s*/,"").trim()||t; }
-function tabDate(t){ const m=String(t||"").match(/(\d{1,2})월\s*(\d{1,2})일?/); return m?`2026-${pad(m[1])}-${pad(m[2])}`:""; }
+function tabDate(t){ const m=String(t||"").match(/(\d{1,2})월\s*(\d{1,2})일?/); if(!m) return ""; const n=new Date(); let y=n.getFullYear(); const gap=+m[1]-(n.getMonth()+1); if(gap>6)y--; else if(gap<-6)y++; return `${y}-${pad(m[1])}-${pad(m[2])}`; }
 function pickDate(sh){ return isDate(sh.actualIn)?sh.actualIn:isDate(sh.arrivePlan)?sh.arrivePlan:isDate(sh.chulgoDate)?sh.chulgoDate:tabDate(sh.tab); }
 function buildIncoming(shipments){
   INC={}; INCSIZE={}; INCSIZED={}; const today=new Date(); today.setHours(0,0,0,0);
